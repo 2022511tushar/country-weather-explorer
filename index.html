@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GeoPulse | Country & Weather Explorer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">🌍 GeoPulse</a>
+      <ul class="nav-links">
+        <li><a href="#search-section">Explore</a></li>
+        <li><a href="https://restcountries.com" target="_blank">Countries API</a></li>
+        <li><a href="https://open-meteo.com" target="_blank">Weather API</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero & Search Section -->
+  <header id="search-section" class="hero">
+    <div class="container">
+      <h1>Explore Nations & Live Capital Weather</h1>
+      <p>Search any country to inspect demographics, geography, and real-time meteorological conditions.</p>
+      <form id="search-form" class="search-box">
+        <input
+          type="text"
+          id="search-input"
+          placeholder="Search for a country (e.g., Japan, Brazil, Canada)..."
+          required
+        />
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </header>
+
+  <!-- Main Content: Country Cards Grid -->
+  <main class="container main-content">
+    <div id="status-message" class="status-message"></div>
+    <section id="countries-grid" class="countries-grid"></section>
+  </main>
+
+  <!-- Weather Details Modal -->
+  <div id="weather-modal" class="modal hidden">
+    <div class="modal-content">
+      <button id="close-modal" class="close-btn">&times;</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 GeoPulse Explorer. Built with HTML, CSS & Vanilla JS.</p>
+      <p>
+        Data powered by <a href="https://restcountries.com" target="_blank">REST Countries</a> &
+        <a href="https://open-meteo.com" target="_blank">Open-Meteo</a>.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
